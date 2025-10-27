@@ -1,0 +1,11 @@
+com\backend\crud\config\CorsConfig.class
+com\backend\crud\productos\controller\ProductoController.class
+com\backend\crud\productos\repository\IProductoRepository.class
+com\backend\crud\clientes\model\Cliente.class
+com\backend\crud\productos\model\Producto.class
+com\backend\crud\clientes\repository\ClienteRepository.class
+com\backend\crud\config\CorsConfig$1.class
+com\backend\crud\productos\service\ProductoService.class
+com\backend\crud\clientes\controller\ClienteController.class
+com\backend\crud\clientes\service\ClienteService.class
+com\backend\crud\CrudApplication.class
